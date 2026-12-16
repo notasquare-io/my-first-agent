@@ -1,0 +1,12 @@
+[
+  {"from": "Layla Haddad <layla@example.com>", "subject": "Do you deliver to Abu Dhabi?", "hours_ago": 2, "message_id": "<sample-1@example.com>",
+   "text": "Hi, I love the cedar candle. Do you deliver to Abu Dhabi, and how long does it take? I'd need it by Saturday for a gift. Thanks, Layla"},
+  {"from": "Weekly Deals <no-reply@shop-deals.example>", "subject": "50% off everything this weekend!", "hours_ago": 5, "message_id": "<sample-2@example.com>",
+   "text": "Don't miss our biggest sale of the year. Unsubscribe here."},
+  {"from": "Omar, Gift Box Co <omar@giftbox.example>", "subject": "Wholesale order for corporate gifts", "hours_ago": 7, "message_id": "<sample-3@example.com>",
+   "text": "Hello, we are putting together 120 corporate gift boxes for January. Could you send your wholesale prices for 120 candles and tell us if you can deliver by 10 January? Regards, Omar"},
+  {"from": "Priya Nair <priya@example.com>", "subject": "Broken candle, I want a refund", "hours_ago": 11, "message_id": "<sample-4@example.com>",
+   "text": "My order arrived with the glass cracked. This is the second time. I want a full refund today or I will post about it."},
+  {"from": "Courier Updates <updates@courier.example>", "subject": "Your shipment has been delivered", "hours_ago": 20, "message_id": "<sample-5@example.com>",
+   "text": "Shipment 88231 was delivered at 14:02."}
+]
