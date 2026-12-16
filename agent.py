@@ -81,6 +81,8 @@ async def main() -> None:
         allowed_tools=TOOLS,
         tools=TOOLS,
         permission_mode="acceptEdits",
+        strict_mcp_config=True,  # no connectors from this laptop's other Claude settings
+        setting_sources=[],
         max_budget_usd=MAX_SPEND_USD,
         max_turns=MAX_STEPS,
         model="claude-sonnet-5-5",

@@ -2,5 +2,6 @@
 .venv/
 outbox/*
 !outbox/.gitkeep
+runs/
 __pycache__/
 .DS_Store
