@@ -50,4 +50,4 @@ Windows: use `.venv\Scripts\python` in place of `.venv/bin/python`.
 
 ## Next level, after the night
 
-Run the email agent every weekday morning: the commands are in the guide, builder lane step 7 (Mac: cron, Windows: Task Scheduler). It runs only while your laptop is awake.
+Run the email agent every morning: the commands are in the guide, builder lane step 7 (Mac: cron, Windows: Task Scheduler). It runs only while your laptop is awake.
