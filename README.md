@@ -36,6 +36,19 @@ GMAIL_APP_PASSWORD=abcd efgh ijkl mnop
 
 Windows: use `.venv\Scripts\python` in place of `.venv/bin/python`.
 
+## The email agent with Codex (no Claude key needed)
+
+Use ChatGPT's Codex instead of Claude? The `codex/` folder runs the same email agent with Codex on your ChatGPT plan. Codex reads the agent card in `codex/AGENTS.md` and uses `codex/inbox.py` (plain Python, nothing to install, no send command).
+
+1. Install Codex and sign in with ChatGPT (the guide's Codex lane, step 1). Put the two Gmail lines in `.env` as above.
+2. Pretend run, from the my-first-agent folder:
+   `codex exec -C codex --skip-git-repo-check --sandbox workspace-write "Do the job now in PRETEND mode."`
+3. Real run (Codex needs network access to reach Gmail):
+   `codex exec -C codex --skip-git-repo-check --sandbox workspace-write -c sandbox_workspace_write.network_access=true "Do the job now."`
+4. Change the rules in the AGENT CARD in `codex/AGENTS.md`, run again.
+
+Drafts only is enforced by the tool (it has no send command) and by the card's hard rules, which Codex follows. Codex itself can run commands, so it is a rule, not a lock: keep the hard rules as they are.
+
 ## The receipt agent
 
 1. It comes with three sample receipts in `inbox/`, so it works before you change anything: `.venv/bin/python agent.py`
